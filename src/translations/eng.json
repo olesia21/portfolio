@@ -1,0 +1,12 @@
+{
+    "home": "#home",
+    "skills": "#skills",
+    "projects": "#projects",
+    "contacts": "#contacts",
+    "welcome_1": "Welcome!",
+    "welcome_2_part1": "My name is",
+    "welcome_2_name": "Olesya",
+    "welcome_2_part2": "and I am a",
+    "welcome_2_role": "junior frontend developer",
+    "contacts_text":"If you are interested in my work, you can contact me in any convenient way."
+    }

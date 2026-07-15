@@ -1,0 +1,19 @@
+$FiraCode: 
+('Regular', 400),
+('Medium', 500),
+('SemiBold', 600),
+('Bold', 700);
+
+
+
+
+@each $name,
+$weight in $FiraCode {
+
+  @font-face {
+    font-family: 'Fira';
+    src: url('../fonts/FiraCode-#{$name}.ttf');
+    font-style: normal;
+    font-weight: $weight;
+  }
+}
